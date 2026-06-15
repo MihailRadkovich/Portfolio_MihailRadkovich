@@ -1,53 +1,122 @@
-# Portfolio_MihailRadkovich
+# 👨‍💻 Михаил Радкович — Data Science & AI Portfolio
 
-Портфолио проектов Михаила Радковича в области анализа данных, машинного обучения, нейронных сетей, обработки естественного языка и инженерии данных.
+Добро пожаловать в мое портфолио.
 
-Репозиторий собран как навигационная витрина: на этой странице можно быстро увидеть общий состав проектов, а в каждой папке находится отдельный файл проекта и подробное описание.
+Здесь собраны проекты, которые отражают мой путь от анализа данных и классического машинного обучения до нейронных сетей, компьютерного зрения, обработки речи, MLOps и разработки AI-систем.
 
-## О репозитории
+Каждый проект — это отдельная практическая задача, в которой я работал с данными, обучал модели, анализировал результаты и изучал инструменты, используемые в реальных Data Science и Machine Learning проектах.
 
-В портфолио включены прикладные работы, где есть самостоятельная инженерная или аналитическая ценность: обработка данных, построение моделей, работа с ML-инструментами, контейнеризация, потоковая обработка, MLOps и интеграция с AI-сервисами.
+---
 
-Материалы, связанные только с базовым знакомством с Python, намеренно не добавлены, чтобы репозиторий оставался сфокусированным на профессионально значимых навыках.
+## 🚀 О чем это портфолио
 
-## Проекты
+Мне интересно создавать системы, которые умеют анализировать данные, понимать текст, распознавать изображения и взаимодействовать с человеком через искусственный интеллект.
 
-| Проект | Направление | Краткое описание |
-|---|---|---|
-| [Classical ML: House Price Prediction](projects/classical-ml-house-prices) | Machine Learning | Анализ табличных данных, feature engineering и сравнение моделей регрессии для прогнозирования стоимости недвижимости. |
-| [Text Analysis and Time Series](projects/nlp-text-analysis-and-time-series) | NLP, Time Series | Обработка текстов, анализ табличных данных и прогнозирование временных рядов. |
-| [Neural Networks and CNN](projects/neural-networks-and-cnn) | Deep Learning | Построение dense-сетей и сверточных нейронных сетей, анализ переобучения и качества моделей. |
-| [TensorFlow Modeling](projects/tensorflow-modeling) | TensorFlow | Практика построения и обучения моделей на TensorFlow/Keras. |
-| [PyTorch Neural Network](projects/pytorch-neural-network) | PyTorch | Создание нейронной сети на PyTorch и полный цикл обучения модели. |
-| [Computer Vision Object Detection](projects/computer-vision-object-detection) | Computer Vision | Работа с задачей обнаружения объектов на изображениях. |
-| [Speech Recognition and Generation](projects/speech-recognition-and-generation) | Speech AI | Распознавание и генерация речи, обработка аудиоданных. |
-| [Natural Language Processing](projects/natural-language-processing) | NLP | Классические этапы обработки естественного языка и подготовка текстовых данных. |
-| [GigaChat Integration](projects/gigachat-integration) | LLM, API | Работа с GigaChat и сценариями интеграции языковой модели. |
-| [SQL Analytics](projects/sql-analytics) | SQL | Аналитические запросы и работа с MS SQL. |
-| [Spark, Hadoop and HDFS](projects/spark-hadoop-hdfs) | Big Data | Практика с экосистемой распределенной обработки данных. |
-| [PySpark, Hive and ClickHouse](projects/pyspark-hive-clickhouse) | Data Engineering | Обработка данных с использованием PySpark, Hive и ClickHouse. |
-| [Airflow, MLflow and MLOps](projects/airflow-mlflow-mlops) | MLOps | Оркестрация, трекинг экспериментов и базовые MLOps-подходы. |
-| [Kafka, Docker, CI/CD and Kubernetes](projects/kafka-docker-cicd) | Data Engineering, DevOps | Потоковая обработка сообщений, контейнеризация и инфраструктурные файлы. |
-| [FastAPI Image Classifier](projects/fastapi-image-classifier) | Backend, Computer Vision | Веб-сервис для классификации изображений с использованием VGG19 и ResNet50. |
-| [Data Analysis and Visualization](projects/data-analysis-visualization) | Data Analysis | Работа с NumPy, Matplotlib и визуальным анализом данных. |
-| [Docker Containerization](projects/docker-containerization) | DevOps | Практика контейнеризации приложения и работы с Docker. |
+Поэтому в репозитории представлены проекты из нескольких направлений:
 
-## Технологии
+* 📊 Анализ данных и визуализация
+* 🤖 Машинное обучение
+* 🧠 Глубокое обучение
+* 👁️ Компьютерное зрение
+* 💬 Обработка естественного языка (NLP)
+* 🎙️ Речевые технологии
+* ⚙️ Data Engineering
+* 🔄 MLOps и автоматизация ML-пайплайнов
+* 🌐 Backend-разработка и AI-интеграции
 
-Python, Pandas, NumPy, Matplotlib, Scikit-Learn, TensorFlow, Keras, PyTorch, FastAPI, SQL, MS SQL, Spark, Hadoop, HDFS, PySpark, Hive, ClickHouse, Kafka, Docker, Kubernetes, GitLab CI, Airflow, MLflow.
+---
 
-## Что показывает это портфолио
+## 📂 Проекты
 
-* Умение проходить полный цикл ML-проекта: от анализа данных до оценки модели.
-* Навык работы с нейронными сетями и библиотеками TensorFlow/PyTorch.
-* Практику в NLP, computer vision и speech AI.
-* Понимание инженерной части: Docker, Kafka, CI/CD, Kubernetes, Airflow, MLflow.
-* Умение оформлять проекты так, чтобы их можно было быстро понять и проверить.
+| Проект | Направление | Что реализовано |
+| --- | --- | --- |
+| [Classical ML: House Price Prediction](projects/classical-ml-house-prices) | Machine Learning | Полный цикл работы с табличными данными: EDA, feature engineering и сравнение моделей регрессии |
+| [Text Analysis and Time Series](projects/nlp-text-analysis-and-time-series) | NLP, Time Series | Анализ текстов и прогнозирование временных рядов |
+| [Neural Networks and CNN](projects/neural-networks-and-cnn) | Deep Learning | Полносвязные и сверточные нейронные сети, анализ качества и переобучения |
+| [TensorFlow Modeling](projects/tensorflow-modeling) | TensorFlow | Построение и обучение моделей на TensorFlow/Keras |
+| [PyTorch Neural Network](projects/pytorch-neural-network) | PyTorch | Разработка и обучение нейронной сети на PyTorch |
+| [Computer Vision Object Detection](projects/computer-vision-object-detection) | Computer Vision | Решение задач обнаружения объектов на изображениях |
+| [Speech Recognition and Generation](projects/speech-recognition-and-generation) | Speech AI | Распознавание и синтез речи |
+| [Natural Language Processing](projects/natural-language-processing) | NLP | Подготовка текстовых данных и классические NLP-подходы |
+| [GigaChat Integration](projects/gigachat-integration) | LLM, API | Интеграция языковых моделей через API |
+| [SQL Analytics](projects/sql-analytics) | SQL | Аналитические запросы и работа с базами данных |
+| [Spark, Hadoop and HDFS](projects/spark-hadoop-hdfs) | Big Data | Работа с распределенной обработкой данных |
+| [PySpark, Hive and ClickHouse](projects/pyspark-hive-clickhouse) | Data Engineering | Обработка и хранение больших объемов данных |
+| [Airflow, MLflow and MLOps](projects/airflow-mlflow-mlops) | MLOps | Оркестрация процессов и управление ML-экспериментами |
+| [Kafka, Docker, CI/CD and Kubernetes](projects/kafka-docker-cicd) | Data Engineering, DevOps | Потоковая обработка, контейнеризация и инфраструктура |
+| [FastAPI Image Classifier](projects/fastapi-image-classifier) | Backend, Computer Vision | Веб-приложение для классификации изображений |
+| [Data Analysis and Visualization](projects/data-analysis-visualization) | Data Analysis | Исследовательский анализ данных и визуализация |
+| [Docker Containerization](projects/docker-containerization) | DevOps | Практика развертывания приложений в контейнерах |
 
-## Возможные улучшения репозитория
+---
 
-* Добавить единый стиль визуальных отчетов и результатов.
-* Для ключевых проектов вынести зависимости в `requirements.txt`.
-* Добавить скриншоты, примеры запуска и выводы моделей.
-* Подготовить GitHub Pages-страницу на основе этого портфолио.
+## 🛠️ Технологический стек
 
+### Data Science & Machine Learning
+
+* Python
+* Pandas
+* NumPy
+* Scikit-Learn
+* TensorFlow
+* Keras
+* PyTorch
+
+### Data Analysis & Visualization
+
+* Matplotlib
+* Seaborn
+* SQL
+
+### Backend & APIs
+
+* FastAPI
+* REST API
+* GigaChat API
+
+### Data Engineering
+
+* Spark
+* PySpark
+* Hadoop
+* HDFS
+* Hive
+* ClickHouse
+* Kafka
+
+### MLOps & DevOps
+
+* Docker
+* Kubernetes
+* Airflow
+* MLflow
+* Git
+* GitLab CI/CD
+
+---
+
+## 🎯 Что можно увидеть в этих проектах
+
+* Подготовку и анализ данных
+* Построение и оценку ML-моделей
+* Работу с нейронными сетями
+* Решение задач Computer Vision и NLP
+* Использование современных инструментов Data Engineering
+* Контейнеризацию и автоматизацию ML-процессов
+* Создание сервисов на базе искусственного интеллекта
+
+---
+
+## 📈 Сейчас я развиваюсь в направлении
+
+* Machine Learning Engineering
+* Computer Vision
+* LLM и AI-ассистентов
+* MLOps
+* Интеллектуальных голосовых систем
+
+---
+
+Спасибо за внимание к моим проектам.
+
+Буду рад обратной связи, предложениям по улучшению и профессиональному общению.
